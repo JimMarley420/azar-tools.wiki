@@ -8,10 +8,10 @@
 - [Troubleshooting](Troubleshooting)
 - [Privacy and security](Privacy-and-security)
 
-**Development**
-- [Build from source](Development)
-- [Self-hosting](Self-hosting)
-- [Relay protocol](Relay-protocol)
+**Development and operations**
+- [Build and test](Development)
+- [Relay architecture and protocol](Relay-protocol)
+- [Deploy relay and website](Self-hosting)
 - [CI and releases](CI-and-releases)
 - [Contributing](Contributing)
 
@@ -19,4 +19,4 @@
 - [Accueil](Accueil)
 - [Installation](Installation-FR)
 - [Sessions](Sessions-FR)
-- [Mises à jour](Mises-a-jour-FR)
+- [Mises à jour et dépannage](Mises-a-jour-FR)

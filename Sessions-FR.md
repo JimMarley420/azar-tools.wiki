@@ -1,11 +1,17 @@
 ## Partager une session
 
-L'hôte crée une session, génère une invitation et l'envoie en privé. Elle expire après cinq minutes et ne peut être utilisée qu'une fois. L'hôte accorde ensuite les permissions à chaque invité.
+L’hôte crée une session, génère une invitation et l’envoie en privé. Elle expire après cinq minutes et peut être utilisée une fois. La vidéo et l’audio de la conversation restent dans Azar.
 
-Il peut suspendre les commandes, retirer un invité ou fermer la session. Gardez les deux applications ouvertes : une coupure réseau de moins de 60 secondes peut permettre une reconnexion. La session expire après quatre heures.
+L’hôte peut autoriser séparément le démarrage, le passage, la fin d’une conversation et la sélection du pays, puis activer les fonctions facultatives. Il peut suspendre les commandes, retirer un invité ou quitter pour fermer la session.
 
-## Fonctionnalités facultatives
+## Utiliser l’application Windows
 
-Les réglages avancés de l'hôte permettent d'activer les messages privés, la lecture vocale locale, Spotify et le choix de la sortie audio de l'onglet. Les demandes Spotify nécessitent une approbation de l'hôte. L'indicateur OBS est réservé au relais local.
+Collez l’invitation dans l’application. Les commandes deviennent disponibles selon les autorisations reçues. Le mode compact et l’option de maintien au premier plan gardent les commandes visibles. Une demande acceptée par le relais doit encore être exécutée par le navigateur et Azar.
 
-L'application Windows propose un mode compact et une option pour rester au premier plan. Les commandes non autorisées restent désactivées.
+## Reconnexion et fonctions facultatives
+
+Gardez les deux applications ouvertes pendant une coupure réseau. La reconnexion est possible pendant 60 secondes au maximum, dans la limite des quatre heures de la session. Fermer ou recharger l’espace de session de l’hôte fait perdre son jeton de reconnexion en mémoire.
+
+Les réglages avancés de l’hôte proposent les messages privés, la lecture vocale locale, Spotify et la sortie audio de l’onglet. Les demandes Spotify nécessitent l’accord de l’hôte. L’indicateur OBS est réservé au relais local.
+
+[Dépannage](Mises-a-jour-FR#dépannage) · [English](Sessions)
