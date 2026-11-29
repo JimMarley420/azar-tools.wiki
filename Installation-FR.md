@@ -8,6 +8,8 @@
 
 ## Invité : Windows
 
-Téléchargez le [dernier installeur stable](https://github.com/JimMarley420/azar-tools/releases/latest) pour Windows 10/11 x64. Lancez l'installation, ouvrez Azar Remote et collez l'invitation de l'hôte.
+Choisissez l’installateur Windows adapté à votre architecture dans la [dernière version stable](https://github.com/JimMarley420/azar-tools/releases/latest). Le fichier sans suffixe d’architecture correspond à x64. Consultez les fichiers de la version pour vérifier la disponibilité de x86 ou d’ARM64. L’environnement .NET est inclus.
+
+Lancez l’installation, ouvrez Azar Remote et collez l’invitation de l’hôte. Pour changer d’architecture, désinstallez d’abord la copie existante. Vos préférences sont conservées.
 
 Suite : [Sessions et fonctionnalités](Sessions-FR).

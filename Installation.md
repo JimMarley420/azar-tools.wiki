@@ -10,8 +10,8 @@ Keep the session tab open while sharing controls. The extension is installed man
 
 ## Guest: Windows
 
-Windows 10 or 11, x64.
+Choose the Windows installer for your architecture from the [latest stable release](https://github.com/JimMarley420/azar-tools/releases/latest). The filename without an architecture suffix is the x64 package. Check the release assets for x86 or ARM64 availability. The setup includes the .NET runtime.
 
-Download the [latest stable installer](https://github.com/JimMarley420/azar-tools/releases/latest), run `AzarRemote-<version>-Setup.exe` and open Azar Remote. Paste the invitation sent by the host.
+Run setup, open Azar Remote, and paste the invitation sent by the host. If you change architectures, uninstall the existing copy first. Your preferences are kept.
 
 Next: [Sessions](Sessions).
